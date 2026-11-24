@@ -218,7 +218,7 @@ function PremiumCardShell({
         <div className="bg-black/70 backdrop-blur-md border-t border-white/10 px-4 sm:px-5 py-3 flex flex-wrap items-center gap-x-4 gap-y-2 text-[10px] sm:text-[11px] text-white/80">
           <span className="inline-flex items-center gap-1 font-bold text-white">
             <Star size={12} className="text-[#e8a020] fill-[#e8a020]" />
-            5.0 <span className="font-medium text-white/60">(9 Google reviews)</span>
+            4.9 <span className="font-medium text-white/60">(20 Google reviews)</span>
           </span>
           <span className="inline-flex items-center gap-1 font-medium">
             <Users size={12} className="text-[#e8a020]" />

@@ -65,7 +65,7 @@ export function HeroCarousel() {
 
           <div className="mt-8 flex flex-wrap justify-center gap-x-5 gap-y-2">
             {[
-              '⭐ 5.0 · 9 Google Reviews',
+              '⭐ 4.9 · 20 Google Reviews',
               '✔ Local Drivers',
               '✔ Air-Conditioned',
               '✔ Private Only',

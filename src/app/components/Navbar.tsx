@@ -177,7 +177,7 @@ function BookNowModal({ onClose }: { onClose: () => void }) {
             <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-[10px] sm:text-[11px] text-white/75 font-medium">
               <span className="inline-flex items-center gap-1">
                 <Star size={11} className="text-[#e8a020] fill-[#e8a020]" />
-                5.0 · 9 Google reviews
+                4.9 · 20 Google reviews
               </span>
               <span className="inline-flex items-center gap-1">
                 <Shield size={11} className="text-[#e8a020]" />

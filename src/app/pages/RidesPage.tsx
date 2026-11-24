@@ -3,7 +3,6 @@ import { Navbar } from '../components/Navbar';
 import { SiteFooter } from '../components/SiteFooter';
 import { ScrollToTopButton } from '../components/ScrollToTopButton';
 import { InstantQuote } from '../components/InstantQuote';
-import { OffseasonBanner } from '../components/OffseasonBanner';
 import { PageTrustLine } from '../components/PageTrustLine';
 import { privateRides, tours } from '../data/tours';
 import {
@@ -66,7 +65,6 @@ export default function RidesPage() {
   return (
     <div className="min-h-screen bg-white">
       <Navbar />
-      <OffseasonBanner />
 
       <section className="relative min-h-[55vh] flex items-end">
         <img
@@ -85,11 +83,8 @@ export default function RidesPage() {
             <br />
             <span className="text-[#e8a020]">& Transfers</span>
           </h1>
-          <p className="text-white/70 text-lg max-w-xl mb-4">
+          <p className="text-white/70 text-lg max-w-xl mb-6">
             Door-to-door transfers across Palawan — just your group, your driver, and the open road.
-          </p>
-          <p className="text-[#ffc84d] text-sm font-black mb-4">
-            Offseason rates — save ₱500 on PPS ↔ El Nido, Port Barton & San Vicente
           </p>
           <PageTrustLine className="mb-6" />
 

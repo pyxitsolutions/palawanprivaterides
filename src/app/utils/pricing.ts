@@ -1,3 +1,6 @@
+/** Set true to restore the ₱500 offseason promo on the routes below. */
+export const OFFSEASON_PROMO_ENABLED = false;
+
 export const OFFSEASON_DISCOUNT_PER_BOOKING = 500;
 
 /** Offseason promo routes — PPS ↔ El Nido, Port Barton & San Vicente */
@@ -11,6 +14,7 @@ export const OFFSEASON_ROUTE_NAMES = [
 ] as const;
 
 export function hasOffseasonDiscount(tourName: string): boolean {
+  if (!OFFSEASON_PROMO_ENABLED) return false;
   return (OFFSEASON_ROUTE_NAMES as readonly string[]).includes(tourName);
 }
 

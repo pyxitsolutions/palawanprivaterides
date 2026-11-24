@@ -1,13 +1,11 @@
 import { lazy, Suspense, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Navbar } from './components/Navbar';
-import { PromoPrice } from './components/PromoPrice';
-import { hasOffseasonDiscount } from './utils/pricing';
 import { tours } from './data/tours';
 import { HeroCarousel } from './components/HeroCarousel';
-import { OffseasonBanner } from './components/OffseasonBanner';
 import { ScrollToTopButton } from './components/ScrollToTopButton';
 import { SiteFooter } from './components/SiteFooter';
+import { StandardPrice } from './components/StandardPrice';
 
 const InstantQuote = lazy(() =>
   import('./components/InstantQuote').then((m) => ({ default: m.InstantQuote })),
@@ -71,7 +69,6 @@ export default function App() {
       {/* Hero */}
       <section id="home">
         <HeroCarousel />
-        <OffseasonBanner />
       </section>
 
       {/* Trust Badges */}
@@ -107,20 +104,18 @@ export default function App() {
               { route: 'Airport / Hotel Transfer', tourName: 'Airport / Hotel Transfer', duration: 'Puerto Princesa', price: 550, note: 'per booking' },
             ].map((item) => {
               const tour = tours.find((t) => t.name === item.tourName);
-              const offseason = tour ? hasOffseasonDiscount(tour.name) : false;
               return (
                 <div key={item.route} className="bg-white rounded-2xl border border-gray-200 px-6 py-5 flex flex-col gap-1 hover:shadow-md transition-shadow">
                   <p className="font-bold text-gray-900 text-sm">{item.route}</p>
                   <p className="text-xs text-gray-400">{item.duration}</p>
                   <div className="mt-3 flex items-end justify-between">
                     <div>
-                      <p className="text-xs text-gray-400">{offseason ? 'Offseason rate from' : 'Starting from'}</p>
-                      <PromoPrice
-                        amount={item.price}
-                        tourName={tour?.name}
-                        size="md"
-                        showSavings
-                      />
+                      <p className="text-xs text-gray-400">Starting from</p>
+                      <StandardPrice
+                          amount={item.price}
+                          size="md"
+                          showLabel
+                        />
                       <p className="text-xs text-gray-400 mt-0.5">{item.note}</p>
                     </div>
                     <button

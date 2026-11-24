@@ -198,7 +198,7 @@ export default function ServicePage() {
           <div className="flex flex-wrap gap-x-4 gap-y-1 mt-3 text-xs text-white/75 font-medium">
             <span className="inline-flex items-center gap-1">
               <Star size={12} className="text-[#e8a020] fill-[#e8a020]" />
-              5.0 · 9 Google reviews
+              4.9 · 20 Google reviews
             </span>
             <span className="inline-flex items-center gap-1">
               <Shield size={12} className="text-[#e8a020]" />
