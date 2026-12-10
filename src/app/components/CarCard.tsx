@@ -283,17 +283,17 @@ function PrivateRideCard(props: CardShellProps) {
         ) : undefined
       }
     >
-      <div className="[&_p]:text-[#e8a020] [&_p]:text-4xl [&_p]:sm:text-[2.75rem] [&_p]:font-black">
+      {/* <div className="[&_p]:text-[#e8a020] [&_p]:text-4xl [&_p]:sm:text-[2.75rem] [&_p]:font-black">
         <PromoPrice amount={displayPrice} tourName={name} size="lg" showSavings={false} />
-      </div>
-      {/* <div>
+      </div> */}
+      <div>
         <p className="text-white/70 text-[11px] font-bold uppercase tracking-widest mb-1">
           Starts From
         </p>
         <div className="[&_p]:text-[#e8a020] [&_p]:text-4xl [&_p]:sm:text-[2.75rem] [&_p]:font-black">
           <PromoPrice amount={displayPrice} tourName={name} size="lg" showSavings={false} />
         </div>
-      </div> */}
+      </div>
     </PremiumCardShell>
   );
 }
