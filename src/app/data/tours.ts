@@ -270,7 +270,7 @@ export const tours: Tour[] = [
     pax: 'Per person',
     description: 'Island-hop Cowrie Island, Luli Island & Pambato Reef. ₱1,800 per person includes roundtrip van transfer, island hopping boat, entrance fees, licensed tour guide, lunch, and life vest. 🌿 Environmental fee: ₱150 per person (paid separately).',
     whatsIncluded: [
-      'Private vehicle & professional driver',
+      'Roundtrip van transfer',
       'Island Hopping Boat',
       'Licensed Tour Guide',
       'Buffet Lunch',
@@ -342,3 +342,19 @@ export const tours: Tour[] = [
 
 export const privateRides = tours.filter((t) => t.type === 'Private Ride' || t.type === 'Transfer');
 export const cityTours = tours.filter((t) => t.type === 'Tour Package');
+
+/** Shared boat / per-person island hops. Other tour packages are private for your group. */
+const JOINER_TOUR_NAMES = new Set([
+  'Honda Bay Island Tour',
+  'El Nido Island Tour A',
+  'El Nido Island Tour B',
+  'El Nido Island Tour C',
+  'El Nido Island Tour D',
+  'Underground River Day Tour',
+  'Iwahig Firefly Watching',
+  'Puerto Princesa City Tour'
+]);
+
+export function isJoinerTour(name: string): boolean {
+  return JOINER_TOUR_NAMES.has(name);
+}

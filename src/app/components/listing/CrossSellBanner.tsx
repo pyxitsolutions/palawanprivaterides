@@ -16,7 +16,7 @@ export function CrossSellBanner({ variant }: CrossSellBannerProps) {
           <div>
             <h2 className="font-black text-gray-900">Also planning tours?</h2>
             <p className="text-sm text-gray-600 mt-1">
-              Underground River, Honda Bay, El Nido island hopping & more — private group tours.
+              Underground River, Honda Bay, El Nido island hopping & more — joiner and private tours.
             </p>
           </div>
         </div>

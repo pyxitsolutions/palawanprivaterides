@@ -11,7 +11,7 @@ import { ServiceStickyCta } from '../components/ServiceStickyCta';
 import { useCurrency } from '../context/CurrencyContext';
 import { PromoPrice, OffseasonBadge } from '../components/PromoPrice';
 import { hasOffseasonDiscount } from '../utils/pricing';
-import { tours } from '../data/tours';
+import { isJoinerTour, tours } from '../data/tours';
 import { buildServiceWhatsAppUrl, getRelatedTours, getServiceListPath } from '../utils/serviceHelpers';
 import {
   getDefaultServiceMeta,
@@ -314,7 +314,15 @@ export default function ServicePage() {
               </a>
 
               <div className="mt-6 pt-4 border-t border-gray-100 space-y-2">
-                {['No shared vans', 'Free cancellation inquiry', 'Fixed, transparent rates', 'Local trusted drivers'].map((item) => (
+                {(tour.type === 'Tour Package'
+                  ? [
+                      isJoinerTour(tour.name) ? 'Joiner tour' : 'Private group',
+                      'Free cancellation inquiry',
+                      'Fixed, transparent rates',
+                      'Licensed local guide',
+                    ]
+                  : ['No shared vans', 'Free cancellation inquiry', 'Fixed, transparent rates', 'Local trusted drivers']
+                ).map((item) => (
                   <div key={item} className="flex items-center gap-2 text-xs text-gray-500">
                     <Check size={11} className="text-primary flex-shrink-0" /> {item}
                   </div>

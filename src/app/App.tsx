@@ -161,7 +161,7 @@ export default function App() {
               {
                 icon: <MapPin size={28} />,
                 title: 'Island Tours',
-                desc: "Explore Palawan's most iconic destinations with a private guided tour — Underground River, Honda Bay, Firefly Watching & more.",
+                desc: "El Nido and Honda Bay island hopping are joiners. Underground River, firefly watching, and the city tour are private for your group.",
                 href: '/tours',
               },
               {
@@ -403,7 +403,7 @@ export default function App() {
               { q: 'How much does a private van transfer from Puerto Princesa to El Nido cost?', a: 'Our private van transfers to El Nido start at ₱7,000 (sedan) up to ₱8,000 (van) depending on vehicle type. Unlike shared vans, you get the entire vehicle for your group — no strangers, no unnecessary detours.' },
               { q: 'How long is the drive from Puerto Princesa to El Nido?', a: 'The drive typically takes 5 to 6 hours depending on road conditions. We recommend an early morning departure to arrive before sunset and make the most of your first day.' },
               { q: 'Do you offer airport pickup in Puerto Princesa?', a: 'Yes. We provide on-time airport transfers from Puerto Princesa Airport to any hotel in the city or surrounding areas. Just share your flight details when booking and we will be there.' },
-              { q: 'Can I book a private tour for my group in Palawan?', a: 'Absolutely. We offer private day tours including the Underground River, Honda Bay Island Hopping, Iwahig Firefly Watching, and Puerto Princesa City Tour — all fully private for your group.' },
+              { q: 'Are the island tours private or joiners?', a: 'El Nido Tours A–D and Honda Bay are joiner tours (shared boat, priced per person). The Underground River, Iwahig Firefly Watching, Puerto Princesa City Tour, and beach day trip are private for your group.' },
               { q: 'What vehicles do you use for transfers?', a: 'We use clean, air-conditioned Sedans, SUVs, and Vans depending on your group size. Vans accommodate up to 13 passengers comfortably.' },
               { q: 'Can I make a stop during the drive to El Nido?', a: 'Yes, stopovers for meals, sightseeing, or photos are available upon request at no extra charge. Just let us know when booking.' },
               { q: 'Is a downpayment required to confirm my booking?', a: 'Yes, a downpayment is required to secure your booking. Once we confirm via WhatsApp, phone, or email, we will send you the payment details. Your reservation is only confirmed upon receipt.' },

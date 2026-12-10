@@ -32,7 +32,7 @@ const filters = [
 
 const highlights = [
   { icon: <Star size={18} />, label: 'Licensed Tour Guides' },
-  { icon: <Users size={18} />, label: 'Private Groups Only' },
+  { icon: <Users size={18} />, label: 'Joiners & Private Tours' },
   { icon: <MapPin size={18} />, label: 'Hotel Pickup Included' },
   { icon: <BadgeCheck size={18} />, label: 'Transparent Pricing' },
 ];
@@ -46,8 +46,8 @@ export default function ToursPage() {
   useEffect(() => {
     setListingPageMeta(
       '/tours',
-      'Private Tour Packages in Palawan | Palawan Private Rides',
-      'Private tours in Puerto Princesa & El Nido — Underground River, Honda Bay, island hopping A–D, firefly watching. From ₱1,500/person plus government fees.',
+      'Tour Packages in Palawan | Palawan Private Rides',
+      'Joiner island hopping in El Nido and Honda Bay, plus private day tours in Puerto Princesa — Underground River, firefly watching, and city tours. From ₱1,500/person plus government fees.',
     );
   }, []);
 
@@ -76,7 +76,7 @@ export default function ToursPage() {
       <section className="relative min-h-[55vh] flex items-end">
         <img
           src={heroImg}
-          alt="Private tour packages in Palawan - Honda Bay and Puerto Princesa tours"
+          alt="Tour packages in Palawan - Honda Bay and Puerto Princesa tours"
           className="absolute inset-0 w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-black/50 backdrop-blur-[2px]" />
@@ -91,8 +91,8 @@ export default function ToursPage() {
             <span className="text-[#e8a020]">Packages</span>
           </h1>
           <p className="text-white/70 text-lg max-w-xl mb-4">
-            Private guided tours in Puerto Princesa and island hopping in El Nido — local guides, your
-            group only.
+            Joiner island hopping in El Nido and Honda Bay, and private day tours in Puerto Princesa —
+            local guides and hotel pickup.
           </p>
           <p className="text-[#ffc84d] text-sm font-black mb-4">
             Tours from {convertPrice(1500)} / person (+ env & entrance where noted)

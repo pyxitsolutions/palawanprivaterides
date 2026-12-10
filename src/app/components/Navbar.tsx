@@ -157,7 +157,7 @@ function BookNowModal({ onClose }: { onClose: () => void }) {
                   PPC & El Nido Tours
                 </p>
                 <h3 className="text-2xl sm:text-3xl font-black text-white mb-1 drop-shadow-md">Tour Packages</h3>
-                <p className="text-white/80 text-[11px] mb-1">Private group · Hotel pickup</p>
+                <p className="text-white/80 text-[11px] mb-1">Joiners & private tours · Hotel pickup</p>
                 <p className="text-white/70 text-xs mb-2 leading-relaxed">
                   Underground River · Honda Bay
                   <br />

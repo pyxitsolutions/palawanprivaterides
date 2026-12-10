@@ -19,6 +19,7 @@ import {
 import { CarDetailsModal } from './CarDetailsModal';
 import { slugify } from '../pages/ServicePage';
 import { useCurrency } from '../context/CurrencyContext';
+import { isJoinerTour } from '../data/tours';
 import { formatTourExtraFeesNote, hasOffseasonDiscount } from '../utils/pricing';
 import { OffseasonBadge, PromoPrice } from './PromoPrice';
 
@@ -268,7 +269,7 @@ function PrivateRideCard(props: CardShellProps) {
       }
       subtitle="Private Transfer Service"
       features={[
-        { icon: Snowflake, label: 'Airconditioned Van' },
+        { icon: Snowflake, label: 'Airconditioned' },
         { icon: UserCircle, label: 'Professional Driver' },
         { icon: BedDouble, label: 'Hotel Pick-up' },
       ]}
@@ -292,6 +293,7 @@ function PrivateRideCard(props: CardShellProps) {
 function TourPackageCard(props: CardShellProps) {
   const { name, type, pricing, displayPrice } = props;
   const envNote = tourEnvFeeNote(name, type);
+  const joiner = isJoinerTour(name);
 
   return (
     <PremiumCardShell
@@ -299,12 +301,12 @@ function TourPackageCard(props: CardShellProps) {
       badge={
         <span className="inline-flex items-center gap-1.5 bg-[#1a3728] border border-[#e8a020] text-[#e8a020] text-[10px] sm:text-xs font-black px-3 py-1.5 rounded-full uppercase tracking-wide shadow-md">
           <Compass size={13} className="shrink-0" />
-          Tour Package
+          {joiner ? 'Joiner' : 'Private Tour'}
         </span>
       }
-      subtitle="Private Guided Tour"
+      subtitle={joiner ? 'Shared Boat Tour' : 'Private Guided Tour'}
       features={[
-        { icon: Users, label: 'Private Group Only' },
+        { icon: Users, label: joiner ? 'Joiner' : 'Private Group Only' },
         { icon: BedDouble, label: 'Hotel Pick-up' },
         { icon: UserCircle, label: 'Licensed Guide' },
       ]}
@@ -332,7 +334,7 @@ function TransferCard(props: CardShellProps) {
       }
       subtitle="Airport & Hotel Transfer"
       features={[
-        { icon: Snowflake, label: 'Airconditioned Van' },
+        { icon: Snowflake, label: 'Airconditioned' },
         { icon: UserCircle, label: 'Professional Driver' },
         { icon: BedDouble, label: 'Door-to-Door' },
       ]}
